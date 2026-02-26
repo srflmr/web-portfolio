@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio Isrofil Amar - Associate Cyber Threat Detection Engineer">
+  <meta name="author" content="Isrofil Amar">
+  <title>Isrofil Amar | Portfolio</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%2306B6D4'/><text x='16' y='23' font-family='Arial' font-size='15' font-weight='bold' fill='white' text-anchor='middle'>IA</text></svg>">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS v4 Play CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4" crossorigin="anonymous"></script>
+
+  <!-- Custom Theme -->
+  <style type="text/tailwindcss">
+    @theme {
+      --font-sans: 'Poppins', sans-serif;
+      --font-mono: 'JetBrains Mono', monospace;
+
+      --color-bg: #FFFFFF;
+      --color-surface: #F8FAFC;
+      --color-text-primary: #0F172A;
+      --color-text-secondary: #64748B;
+      --color-accent: #06B6D4;
+      --color-accent-hover: #0891B2;
+      --color-accent-light: #ECFEFF;
+      --color-border: #E2E8F0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: var(--font-sans);
+    }
+
+    .font-mono {
+      font-family: var(--font-mono);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+    }
+
+    @layer components {
+      .focus-ring {
+        @apply focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-bg;
+      }
+    }
+  </style>
+</head>
+<body class="bg-bg text-text-primary antialiased">
+
+  <a href="#content" class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 bg-bg border border-border px-3 py-2 rounded-md z-[100] text-sm font-medium text-text-primary focus-ring">
+    Skip to content
+  </a>
+
+  <!-- Navigation -->
+  <header class="fixed top-0 left-0 right-0 bg-bg/95 backdrop-blur-sm z-50 border-b border-border">
+    <nav class="max-w-6xl mx-auto px-6 py-4">
+      <div class="flex items-center justify-between">
+        <a href="index.html" class="text-xl font-semibold text-text-primary hover:text-accent transition-colors focus-ring rounded-sm">
+          IA
+        </a>
+        <ul class="flex items-center gap-8">
+          <li>
+            <a href="index.html" class="text-accent font-medium focus-ring rounded-sm" aria-current="page">Home</a>
+          </li>
+          <li>
+            <a href="about.html" class="text-text-secondary hover:text-accent transition-colors focus-ring rounded-sm">About</a>
+          </li>
+          <li>
+            <a href="contact.html" class="text-text-secondary hover:text-accent transition-colors focus-ring rounded-sm">Contact</a>
+          </li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main id="content">
+    <!-- Hero Section -->
+    <section class="pt-24 pb-12 md:pt-32 md:pb-16 lg:pt-32 lg:pb-20">
+      <div class="max-w-6xl mx-auto px-6">
+        <div class="flex flex-col lg:flex-row items-center lg:justify-between gap-12 lg:gap-16">
+          <!-- Profile Image -->
+          <div class="flex-shrink-0">
+            <div class="w-48 h-48 md:w-64 md:h-64 rounded-full overflow-hidden bg-surface border-4 border-border">
+              <img
+                src="assets/images/profile.jpg"
+                alt="Isrofil Amar"
+                class="w-full h-full object-cover"
+              />
+            </div>
+          </div>
+
+          <!-- Hero Content -->
+          <div class="text-center lg:text-left flex-1">
+            <p class="text-sm font-mono text-text-secondary mb-2">Hello, I'm</p>
+            <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold text-text-primary leading-tight mb-4">
+              Isrofil Amar
+            </h1>
+            <p class="text-lg md:text-xl text-text-secondary font-semibold mb-4">
+              Associate Cyber Threat <span class="whitespace-nowrap">Detection Engineer</span>
+            </p>
+            <p class="text-base md:text-lg text-text-secondary max-w-2xl mx-auto lg:mx-0 leading-relaxed text-pretty mb-8">
+              Every log tells a story.<br>
+              I read between the lines —<span class="hidden lg:inline"> </span><br class="lg:hidden">detection engineering isn't just my job;<br>
+              it's how I protect what&nbsp;matters.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
+              <a href="about.html" class="inline-flex items-center justify-center px-6 py-3 bg-accent hover:bg-accent-hover text-white font-semibold rounded-lg transition-colors focus-ring">
+                Learn More
+              </a>
+              <a href="contact.html" class="inline-flex items-center justify-center px-6 py-3 border-2 border-border hover:border-accent text-text-primary hover:text-accent font-semibold rounded-lg transition-colors focus-ring">
+                Get in Touch
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Preview Section -->
+    <section class="py-16 md:py-24 bg-surface">
+      <div class="max-w-6xl mx-auto px-6">
+        <div class="text-center mb-8 md:mb-12">
+          <h2 class="text-2xl md:text-3xl font-semibold text-text-primary mb-4">About Me</h2>
+          <p class="text-text-secondary max-w-2xl mx-auto leading-relaxed text-pretty">
+            Security analyst turned detection engineer — reading between the lines to make the unseen visible.
+          </p>
+        </div>
+
+        <div class="grid sm:grid-cols-3 gap-6 md:gap-8">
+          <div class="bg-bg p-6 md:p-8 rounded-xl border border-border">
+            <div class="w-12 h-12 bg-accent-light rounded-lg flex items-center justify-center mb-4">
+              <svg class="w-6 h-6 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/>
+              </svg>
+            </div>
+            <h3 class="text-lg font-semibold text-text-primary mb-2">Security</h3>
+            <p class="text-base text-text-secondary leading-relaxed text-pretty">
+              Specialized in threat detection, SIEM operations, and security monitoring.
+            </p>
+          </div>
+
+          <div class="bg-bg p-6 md:p-8 rounded-xl border border-border">
+            <div class="w-12 h-12 bg-accent-light rounded-lg flex items-center justify-center mb-4">
+              <svg class="w-6 h-6 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"/>
+              </svg>
+            </div>
+            <h3 class="text-lg font-semibold text-text-primary mb-2">Development</h3>
+            <p class="text-base text-text-secondary leading-relaxed text-pretty">
+              Building tools and automation scripts for security operations.
+            </p>
+          </div>
+
+          <div class="bg-bg p-6 md:p-8 rounded-xl border border-border">
+            <div class="w-12 h-12 bg-accent-light rounded-lg flex items-center justify-center mb-4">
+              <svg class="w-6 h-6 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/>
+              </svg>
+            </div>
+            <h3 class="text-lg font-semibold text-text-primary mb-2">Learning</h3>
+            <p class="text-base text-text-secondary leading-relaxed text-pretty">
+              Continuously expanding knowledge through certifications and hands-on experience.
+            </p>
+          </div>
+        </div>
+
+        <div class="text-center mt-10">
+          <a href="about.html" class="inline-flex items-center text-accent hover:text-accent-hover font-semibold transition-colors focus-ring rounded-sm">
+            View Full Profile
+            <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Certifications Preview Section -->
+    <section class="py-16 md:py-24">
+      <div class="max-w-6xl mx-auto px-6">
+        <div class="text-center mb-8 md:mb-12">
+          <h2 class="text-2xl md:text-3xl font-semibold text-text-primary mb-4">Certifications</h2>
+          <p class="text-text-secondary max-w-2xl mx-auto leading-relaxed text-pretty">
+            Professional certifications demonstrating expertise in cybersecurity and cloud technologies.
+          </p>
+        </div>
+
+        <!-- Featured Badges Grid (4 badges) -->
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-6 md:gap-8 justify-items-center">
+          <div data-iframe-width="150" data-iframe-height="270" data-share-badge-id="3ce3bbbd-66d0-4ece-801d-7d279617d14d" data-share-badge-host="https://www.credly.com">
+            <div class="w-[150px] h-[270px] bg-surface rounded-xl border border-border flex flex-col items-center justify-center gap-3"><div class="w-12 h-12 rounded-full bg-accent-light flex items-center justify-center"><svg class="w-6 h-6 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"/></svg></div><p class="text-xs text-text-secondary">Loading badge…</p></div>
+          </div>
+          <div data-iframe-width="150" data-iframe-height="270" data-share-badge-id="fe1cbbb6-c452-4885-9874-6b9a6db79056" data-share-badge-host="https://www.credly.com">
+            <div class="w-[150px] h-[270px] bg-surface rounded-xl border border-border flex flex-col items-center justify-center gap-3"><div class="w-12 h-12 rounded-full bg-accent-light flex items-center justify-center"><svg class="w-6 h-6 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"/></svg></div><p class="text-xs text-text-secondary">Loading badge…</p></div>
+          </div>
+          <div data-iframe-width="150" data-iframe-height="270" data-share-badge-id="eac07a29-6681-4715-bbe2-e55076b03996" data-share-badge-host="https://www.credly.com">
+            <div class="w-[150px] h-[270px] bg-surface rounded-xl border border-border flex flex-col items-center justify-center gap-3"><div class="w-12 h-12 rounded-full bg-accent-light flex items-center justify-center"><svg class="w-6 h-6 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"/></svg></div><p class="text-xs text-text-secondary">Loading badge…</p></div>
+          </div>
+          <div data-iframe-width="150" data-iframe-height="270" data-share-badge-id="acae8294-ff72-40ed-8b3a-a6c527ff3629" data-share-badge-host="https://www.credly.com">
+            <div class="w-[150px] h-[270px] bg-surface rounded-xl border border-border flex flex-col items-center justify-center gap-3"><div class="w-12 h-12 rounded-full bg-accent-light flex items-center justify-center"><svg class="w-6 h-6 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"/></svg></div><p class="text-xs text-text-secondary">Loading badge…</p></div>
+          </div>
+        </div>
+
+        <div class="text-center mt-10">
+          <a href="about.html#certifications" class="inline-flex items-center text-accent hover:text-accent-hover font-semibold transition-colors focus-ring rounded-sm">
+            View All Certifications
+            <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-16 md:py-24 bg-surface">
+      <div class="max-w-6xl mx-auto px-6 text-center">
+        <h2 class="text-2xl md:text-3xl font-semibold text-text-primary mb-4">Let's Connect</h2>
+        <p class="text-text-secondary max-w-xl mx-auto mb-8 leading-relaxed text-pretty">
+          Whether you're hiring, collaborating, or just want to chat about cybersecurity — reach out.
+        </p>
+        <a href="contact.html" class="inline-flex items-center justify-center px-8 py-3 bg-accent hover:bg-accent-hover text-white font-semibold rounded-lg transition-colors focus-ring">
+          Contact Me
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="py-8 border-t border-border">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="flex flex-col md:flex-row items-center justify-between gap-4">
+        <p class="text-sm text-text-secondary">
+          &copy; 2026 Isrofil Amar. All rights reserved.
+        </p>
+        <div class="flex items-center gap-6">
+          <a href="https://linkedin.com/in/isrofilamar" target="_blank" rel="noopener noreferrer" class="text-text-secondary hover:text-accent transition-colors focus-ring rounded-sm" aria-label="LinkedIn">
+            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+            </svg>
+          </a>
+          <a href="https://github.com/srflmr" target="_blank" rel="noopener noreferrer" class="text-text-secondary hover:text-accent transition-colors focus-ring rounded-sm" aria-label="GitHub">
+            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+            </svg>
+          </a>
+          <a href="https://credly.com/users/isrofilamar" target="_blank" rel="noopener noreferrer" class="text-text-secondary hover:text-accent transition-colors focus-ring rounded-sm" aria-label="Credly">
+            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm0 2c5.523 0 10 4.477 10 10s-4.477 10-10 10S2 17.523 2 12 6.477 2 12 2zm0 3a7 7 0 100 14 7 7 0 000-14z"/>
+            </svg>
+          </a>
+          <a href="mailto:isrofil.amar@gmail.com" class="text-text-secondary hover:text-accent transition-colors focus-ring rounded-sm" aria-label="Email">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Credly Embed Script -->
+  <script type="text/javascript" async src="https://cdn.credly.com/assets/utilities/embed.js"></script>
+</body>
+</html>
